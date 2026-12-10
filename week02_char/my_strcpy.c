@@ -2,8 +2,8 @@
 
 char *my_strcpy(char *dst,const char *src)
 {
-        //判空
-    if(src==NULL)
+        //判空：源和目的地都要判，只判一个另一个照样崩
+    if(dst==NULL || src==NULL)
     {
         return 0;
     }
@@ -23,7 +23,7 @@ char *my_strcpy(char *dst,const char *src)
 
 char *my_strncpy(char *dst,const char *src,size_t n)  //带限制的复制，最多复制n个字符
 {
-    if(src==NULL)
+    if(dst==NULL || src==NULL)
     {
         return 0;
     }

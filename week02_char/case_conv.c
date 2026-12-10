@@ -3,6 +3,10 @@
 
 void to_upper(char *s)
 {   
+    if(s==NULL)
+    {
+        return;
+    }
     int i=0;
     while(s[i] !='\0')
     {
@@ -17,6 +21,10 @@ void to_upper(char *s)
 
 void to_lower(char *s)
 {
+    if(s==NULL)
+    {
+        return;
+    }
     int i=0;
     while(s[i] !='\0')
     {
@@ -31,6 +39,10 @@ void to_lower(char *s)
 
 void to_upper2(char *s)
 {
+    if(s==NULL)
+    {
+        return;
+    }
     int i=0;
     while(s[i] !='\0')
     {
@@ -45,6 +57,10 @@ void to_upper2(char *s)
 
 void to_lower2(char *s)
 {
+    if(s==NULL)
+    {
+        return;
+    }
     int i=0;
     while(s[i] !='\0')
     {
@@ -67,4 +83,6 @@ int main()
 
     printf("%s\n", str1); // 预期 "ABC123"
     printf("%s\n", str2); // 预期 "abc123"
+
+    return 0;
 }

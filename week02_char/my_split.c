@@ -2,9 +2,10 @@
 
 int my_split(char *s,char sep,char *out[],int max)
 {
-    if(s==NULL)
+    //判空 + 判容量：容量<=0 时不能写 out[0]，写之前必须挡掉
+    if(s==NULL || out==NULL || max<=0)
     {
-        printf("invalid input");
+        printf("invalid input\n");
         return -1;
     }
     if(*s=='\0') return 0;
