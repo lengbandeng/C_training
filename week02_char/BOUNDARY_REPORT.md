@@ -6,6 +6,7 @@
 - 驱动脚本：`E:\C Trainning\week02_char\tests\run_tests.ps1`
 - 编译器：gcc 16.2.0（MinGW-w64，x86_64-w64-mingw32），`-std=c11 -Wall -Wextra -Wpedantic`
 - 运行环境：Windows + Windows PowerShell 5.1（本机没有 pwsh 7）
+- 笔记文档见[[bug]]
 
 ## 一句话结论
 

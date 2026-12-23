@@ -2,7 +2,7 @@
 
 char *my_strcpy(char *dst,const char *src)
 {
-        //判空：源和目的地都要判，只判一个另一个照样崩
+    //判空：源和目的地都要判，只判一个另一个照样崩
     if(dst==NULL || src==NULL)
     {
         return 0;
@@ -55,7 +55,7 @@ int main()
     char d2[10]="";
     my_strcpy(d1,str1);
     my_strncpy(d2,str2,5);
-    printf("%s\n",str1);
-    printf("%s\n",str2);
+    printf("%s\n",d1);
+    printf("%s\n",d2);
     return 0;
 }

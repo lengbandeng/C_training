@@ -11,10 +11,11 @@ int main()
     while(res!=1)
     {
         int ch;
-        while((ch=getchar())!='\n');
+        while((ch=getchar())!='\n');//清空缓冲区
         printf("invalid input,try again\n");
         res=scanf("%d",&num);
     }
     printf("successfully enter %d\n",num);
     return 0;
 }
+
